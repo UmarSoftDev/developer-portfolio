@@ -1,0 +1,33 @@
+
+
+.skills{
+    background: #111827;
+    padding: 80px 40px;
+    width: 100%;
+
+}
+
+.skills-container{
+    max-width: 1200px;
+    margin: 0 auto;
+    border: 5px solid red;
+
+
+
+
+
+}
+
+.skills-title{
+    font-size: 36px;
+    text-align: center;
+    color: #A78BFA;
+    margin-bottom: 40px;
+
+}
+
+.skills-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}

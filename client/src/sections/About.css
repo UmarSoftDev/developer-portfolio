@@ -1,0 +1,44 @@
+
+
+.about{
+    background-color: #111827;
+    padding: 80px 40px;
+    width: 100%;
+}
+
+.about-container{
+    max-width: 1000px;
+    
+    margin: 0 auto;
+
+
+}
+
+.about-title{
+    color: #A78BFA;
+    font-size: 36px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.about-content{
+    color: #9CA3AF;
+    max-width: 850px;
+    text-align: left;
+    margin: 0 auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+
+.about-content p {
+    margin-bottom: 16px;
+}
+
+
+@media (max-width: 768px){
+    .about{
+        padding: 80px 20px;
+       
+    }
+}
