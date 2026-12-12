@@ -1,0 +1,197 @@
+
+
+.contact-section{
+     width: 100%;
+    background-color: #111827;
+    color: white;
+    padding: 80px 40px;
+    
+}
+
+.contact-container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-heading{
+     font-size: 36px;
+    text-align: center;
+    color: #A78BFA;
+}
+
+.contact-subtitle{
+    text-align: center;
+    color: #9CA3AF;
+     margin-bottom: 40px;
+}
+
+.contact-content{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    margin: 0px 20px;
+
+}
+
+.contact-info {
+    flex: 0.9;
+}
+
+.contact-info h2{
+    font-weight: 600;
+    
+}
+
+.contact-info > p{
+
+    color: #9CA3AF;
+    margin: 15px 0px;
+}
+
+.contact-details{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.links{
+    
+      color: #9CA3AF;
+    text-decoration: none;
+
+}
+
+.links:hover{
+       color: #60A5FA;
+}
+
+
+.email-box{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo{
+    color:#A78BFA ;
+    font-size: 20px;
+}
+
+.logo-name{
+    font-weight: 500;
+}
+
+.github-box{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.linkedin-box{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+
+
+/* form-side */
+
+
+
+.contact-form {
+     flex: 1.1;
+    background-color: #1F2937;
+    border-radius: 10px;
+}
+
+
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    
+
+}
+
+.form-title{
+    font-size: 20px;
+    font-weight: 500;
+
+    
+}
+
+.input-name{
+    color: #9CA3AF;
+    margin: 10px 0px;
+}
+
+.contact-form input{
+    background-color: #111827;
+    border: 2px solid #374151;
+    border-radius: 10px;
+    color:#9CA3AF ;
+    height: 45px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.contact-form input:focus {
+    outline: none;
+    
+}
+
+.contact-form textarea{
+    /* font-size: 30px; */
+     font-family: inherit;
+    resize: none;
+    background-color: #111827;
+    border: 2px solid #374151;
+    border-radius: 10px;
+    color:#9CA3AF ;
+    height: 100px;
+    padding: 10px;
+    font-size: 16px;
+  
+}
+
+.contact-form textarea:focus {
+    outline: none;
+    
+}
+
+.submit-btn{
+    margin-top: 10px ;
+    background-color: #A78BFA;
+    height: 45px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius:10px;
+    border: none;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    
+    
+}
+
+.submit-btn span{
+    padding-top: 6px;
+}
+
+
+@media (max-width: 768px) {
+   .contact-content{
+    flex-direction: column;
+    gap: 50px;
+   }
+}
+
+@media (max-width: 992px) {
+    
+}
+

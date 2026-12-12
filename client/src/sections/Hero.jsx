@@ -6,7 +6,7 @@ import './Hero.css';
 function Hero() {
 
     return (
-        <section className="hero">
+        <section id="home"className="hero">
             <div className="hero-container">
                 <div className="hero-content">
                     <h1 className="hero-title">Hello, I'm <span>Umar Farooq</span></h1>
