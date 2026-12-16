@@ -1,14 +1,58 @@
 import './Contact.css';
 
 
+import submitContact from '../services/contactServices';
+
+
 import { MdOutlineEmail } from "react-icons/md";
 import { FiGithub } from "react-icons/fi";
 import { FiLinkedin } from "react-icons/fi";
 import { FaArrowRightLong } from "react-icons/fa6";
+import { useState } from 'react';
+
+import toast from 'react-hot-toast';
 
 
+
+const initialState = {
+    name: "",
+    email: "",
+    subject: "",
+    message: ""
+};
 
 function Contact(){
+
+   const [formData , setFormData] = useState(initialState);
+
+   
+
+
+   const handleChange = (e) => {
+    
+
+    const { name, value } = e.target;
+
+    setFormData({...formData , [name] : value});
+
+};
+
+const handleSubmit = async (e) => {
+    e.preventDefault();
+
+    try {
+        const response = await submitContact(formData);
+
+        toast.success(response.message);
+        setFormData(initialState);
+
+    } catch (error) {
+         toast.error(error.message);
+    }
+};
+
+
+
 
 
     return(
@@ -59,19 +103,22 @@ function Contact(){
                         </div>
                     </div>
                     <div className="contact-form">
-                        <form action="#">
+                        <form onSubmit={handleSubmit}>
                             <h2 className="form-title">Send Me a Message</h2>
                             <label htmlFor="name" className="input-name" >Name</label>
-                            <input type="text" id="name" name="name" placeholder="Enter your name" />
+                            <input type="text" id="name" name="name" placeholder="Enter your name"  value={formData.name} onChange={handleChange}/>
                             <label htmlFor="email" className="input-name">Email</label>
-                            <input type="email" id="email" name="email" placeholder="Enter your email"/>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" value={formData.email} onChange={handleChange}/>
                             <label htmlFor="subject" className="input-name">Subject</label>
-                            <input type="text" id="subject" name="subject" placeholder="Message subject"/>
+                            <input type="text" id="subject" name="subject" placeholder="Message subject" value={formData.subject} onChange={handleChange}/>
                             <label htmlFor="message" className="input-name">Message</label>
                             <textarea
                             name="message"  
                              id="message"
-                             placeholder="Write your message..."></textarea>
+                             placeholder="Write your message..."
+                             value={formData.message}
+                             onChange={handleChange}
+                             ></textarea>
                             <button type="submit" className="submit-btn">Send Message <span><FaArrowRightLong /></span>
                             </button>
                         </form>

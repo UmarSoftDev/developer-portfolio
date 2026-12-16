@@ -14,7 +14,11 @@ function Hero() {
                     <p className="hero-paragraph">I’m a passionate Full Stack Developer focused on building modern, scalable, and user-friendly web applications with the MERN & PERN stack.</p>
                     <div className="hero-buttons">
                         <button className="btn btn-primary">View Projects</button>
-                        <button className="btn btn-secondary">Download CV</button>
+                    
+                            <a className="btn btn-secondary" href="/Umar_Resume.pdf" download>
+                             Download CV
+                            </a>
+                        
                     </div>
                 </div>
                 <div className="hero-image">

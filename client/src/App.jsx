@@ -6,9 +6,13 @@ import Hero from "./sections/Hero";
 import Projects from "./sections/Projects";
 import Skills from "./sections/Skills";
 
+
+import { Toaster } from 'react-hot-toast';
+
 function App(){
   return (
     <>
+    <Toaster position="top-center" />
     <NavBar/>
     <Hero/>
     <About/>
