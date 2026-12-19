@@ -190,10 +190,41 @@
 
 
 @media (max-width: 768px) {
+    .contact-heading{
+        font-size: 32px;
+    }
+
+    .contact-subtitle{
+        font-size: 15px;
+
+
+
+    }
+
+    .contact-info p{
+        font-size: 15px;
+    }
+    
    .contact-content{
     flex-direction: column;
     gap: 50px;
    }
+
+   .contact-info h2{
+    font-size: 20px;
+    
+}
+    .contact-details h3{
+        font-size: 16px;
+
+    }
+    .links{
+        font-size: 15px;
+    }
+
+    .form-title{
+        font-size: 18px;
+    }
 }
 
 

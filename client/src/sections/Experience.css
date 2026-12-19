@@ -96,12 +96,25 @@
 
 
 @media (max-width: 576px) {
+    .ex-heading{
+        font-size: 18px;
+        
+    }
+    .ex-title{
+        font-size: 32px;
+    }
+    .ex_para{
+        font-size: 14.5px;
+    }
    .ex-category  {
     
     font-size: 13px;
   
 }
 }
+
+
+
 
 
 

@@ -37,6 +37,10 @@
 
 
 @media (max-width: 768px){
+    .about-title{
+        font-size: 32px;
+    }
+
     .about{
         padding: 80px 20px;
        

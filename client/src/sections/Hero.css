@@ -105,19 +105,29 @@
     }
     
     .hero-title{
-        font-size: 35px;
+        
+        font-size: 30px;
+    }
+
+    .hero-subtitle{
+        font-size: 20px;
     }
 
     .hero-paragraph{
-        font-size: 18px;
+        font-size: 16px;
     }
 
     .hero{
         padding: 60px 20px;
     }
 
+    .btn{
+        
+        font-size: 14px;
+    }
     .hero-buttons{
     justify-content: center;
+   
 }
 
 

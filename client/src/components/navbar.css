@@ -45,11 +45,18 @@
     color: #A78BFA;
 }
 
+.nav-links a.active {
+    color: #A78BFA;
+}
+
 
 @media (max-width: 768px) {
     /* Mobile CSS */
 
    
+    .logo{
+        font-size: 20px;
+    }
 
     .button{
         display: block;

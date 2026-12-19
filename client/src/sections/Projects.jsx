@@ -1,24 +1,71 @@
 
 import './Projects.css';
 import projects from '../data/projects.js';
+import { motion } from "motion/react";
+
+
+const containerVariants = {
+    hidden: {},
+    visible: {
+        transition: {
+            staggerChildren: 0.2
+        }
+    }
+};
+
+
+const childVariants = {
+    hidden: {
+        opacity: 0,
+        y: 30
+    },
+    visible: {
+        opacity: 1,
+        y: 0,
+        transition: {
+            duration: 0.8
+        }
+    }
+};
+
 
 function Projects() {
     return (
         <section id="projects" className="projects">
             <div className="projects-container">
 
-                <h1 className="projects-title">My Projects</h1>
+                <motion.h1
+                    className="projects-title"
+                    initial={{ opacity: 0, y: 30 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.8 }}
+                    viewport={{ once: true }}
+                >
+                    My Projects
+                </motion.h1>
 
-                <div className="projects-grid">
+                <motion.div
+                    className="projects-grid"
+                    variants={containerVariants}
+                    initial="hidden"
+                    whileInView="visible"
+                    viewport={{ once: true }}
+                >
 
                     {projects.map((p) => (
-                        <div className="project-card" key={p.id}>
+                        <motion.div
+                            className="project-card"
+                            key={p.id}
+                            variants={childVariants}
+                        >
 
                             <h3 className="project-name">
                                 {p.name}
                             </h3>
 
-                            <p className="project-category">{p.category}</p>
+                            <p className="project-category">
+                                {p.category}
+                            </p>
 
                             <p className="project-description">
                                 {p.description}
@@ -58,12 +105,10 @@ function Projects() {
 
                             </div>
 
-                        
-
-                        </div>
+                        </motion.div>
                     ))}
 
-                </div>
+                </motion.div>
             </div>
         </section>
     );
