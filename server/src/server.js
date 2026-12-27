@@ -16,7 +16,7 @@ const serverStart = async function(){
             console.log("app is running on port: ", PORT);
         })
     } catch (error) {
-        console.log("Database connection failed:", err.message);
+        console.log("Database connection failed:", error.message);
         process.exit(1);
     }
 }

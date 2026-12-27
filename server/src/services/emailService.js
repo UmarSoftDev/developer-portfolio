@@ -9,8 +9,7 @@ const transporter  = nodemailer.createTransport({
     }
 });
 
-console.log("EMAIL: ",process.env.EMAIL_USER);
-console.log("PASS: ",process.env.EMAIL_PASS);
+
 
 
 export const sendEmail = async (name, email, subject, message) => {
