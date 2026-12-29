@@ -31,7 +31,7 @@ const childVariants = {
 
 function Projects() {
     return (
-        <section id="projects" className="projects">
+        <section className="projects">
             <div className="projects-container">
 
                 <motion.h1

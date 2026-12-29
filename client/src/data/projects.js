@@ -13,7 +13,7 @@ const projects = [
       "React Router",
       "React Hot Toast"
     ],
-    github: "#",
+    github: "https://github.com/UmarSoftDev/Vocaby.git",
     demo: "#"
   },
   {
@@ -48,8 +48,8 @@ const projects = [
       "Mongoose",
       "JavaScript"
     ],
-    github: "#",
-    demo: "#"
+    github: "https://github.com/UmarSoftDev/Examify.git",
+    demo: "https://examify-byc6mwlis-umar-s-team7.vercel.app"
   }
 ];
 
